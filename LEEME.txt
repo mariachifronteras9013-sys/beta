@@ -1,0 +1,26 @@
+MARIAChi FRONTERAS — SITIO WEB
+
+Páginas incluidas:
+- index.html: Inicio
+- servicios.html: Servicios
+- galeria.html: Galería
+- contacto.html: Contacto (formulario que prepara un mensaje de WhatsApp)
+
+Para previsualizar:
+1. Descomprime el ZIP.
+2. Abre index.html en tu navegador.
+
+Para publicar:
+Sube todos los archivos y la carpeta assets, manteniendo la misma estructura, a tu hosting (por ejemplo, el administrador de archivos de tu dominio o un servicio de hosting estático).
+
+Antes de publicar, revisa:
+- El teléfono/WhatsApp configurado: +51 907 943 956.
+- Los servicios, cobertura, precio inicial y textos.
+- Añade tus enlaces reales de redes sociales y más fotos si deseas ampliar la galería.
+
+El sitio es estático: no requiere base de datos. El formulario abre WhatsApp y no almacena información.
+
+Red social añadida:
+- TikTok: https://www.tiktok.com/@mariachifronteras
+El enlace aparece en el menú de navegación y en el pie de página de todas las secciones. También aparece como acceso directo en la portada.
+\nArchivos multimedia añadidos:\n- assets/logo-mariachi.webp: logo oficial proporcionado.\n- assets/muestra-trabajo.mp4: video de presentación incluido en Inicio y Galería.\nAl publicar, sube también la carpeta assets completa.\n
